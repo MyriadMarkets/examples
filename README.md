@@ -26,13 +26,15 @@ Magic accounts use Proxy Wallets on the backend
 
 Code examples for interacting with Safe Wallets are available
 
-Browser wallets(Metamask, Coinbase Wallet, etc) use Safes on the backend
+Browser wallets(Metamask, Binance Wallet) use Safes on the backend
 
+For example:0xd38d608473ce219b5c26f9c72435513e9a8854a7
 
 ### Usage
-Populate your .env file based on .env.example.
+Populate your .env file based on .evm.example.
 
 Run examples using ts-node:
 ```bash
 ts-node examples/safeWallet/split.ts
 ```
+
